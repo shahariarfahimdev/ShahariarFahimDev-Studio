@@ -1,0 +1,122 @@
+{
+  "course-enrollment-manager": {
+    "image": "assets/projects/course-enrollment-manager.webp",
+    "alt": "Concept illustration of a dual-panel course enrollment dashboard with a roster and registration controls"
+  },
+  "student-course-registration-system": {
+    "image": "assets/projects/student-course-registration-system.webp",
+    "alt": "Concept illustration of a student search and course registration dashboard"
+  },
+  "whats-up-bro-game": {
+    "image": "assets/projects/whats-up-bro-game.webp",
+    "alt": "Concept illustration of a colorful arcade quiz and a wrapped surprise gift",
+    "live": "https://shahariarfahimdev.github.io/whats-up-bro-game/",
+    "label": "Play game"
+  },
+  "smart-elevator": {
+    "image": "assets/projects/smart-elevator.webp",
+    "alt": "Architectural render of a modern elevator lobby with stainless steel doors and a touchscreen floor selector",
+    "live": "https://shahariarfahimdev.github.io/Smart-Elevator/",
+    "label": "Open live project"
+  },
+  "crazy-numbers": {
+    "image": "assets/projects/crazy-numbers.webp",
+    "alt": "Concept illustration of a grid of randomly styled letters and numbers",
+    "live": "https://shahariarfahimdev.github.io/Crazy-Numbers/",
+    "label": "Open live project"
+  },
+  "fahimos-1.0": {
+    "image": "assets/projects/fahimos-1.0.webp",
+    "alt": "Concept illustration of a daily planner with time slots and a study checklist",
+    "live": "https://shahariarfahimdev.github.io/fahimOS-1.0/",
+    "label": "Open live project"
+  },
+  "react-calendar-2026": {
+    "image": "assets/projects/react-calendar-2026.webp",
+    "alt": "Concept illustration of a full-year 2026 calendar with twelve month grids"
+  },
+  "fahimos-2.0": {
+    "image": "assets/projects/fahimos-2.0.webp",
+    "alt": "Concept illustration of a planning dashboard with a journal panel",
+    "live": "https://shahariarfahimdev.github.io/FahimOS-2.0/",
+    "label": "Open live project"
+  },
+  "fahimos-2.0.1": {
+    "image": "assets/projects/fahimos-2.0.1.webp",
+    "alt": "Concept illustration of an assignment list, reminders, and a small calendar",
+    "live": "https://shahariarfahimdev.github.io/FahimOS-2.0.1/",
+    "label": "Open live project"
+  },
+  "fahimos-2.0.2": {
+    "image": "assets/projects/fahimos-2.0.2.webp",
+    "alt": "Concept illustration of a productivity dashboard with an agenda, file preview, and backup controls",
+    "live": "https://shahariarfahimdev.github.io/FahimOS-2.0.2/",
+    "label": "Open live project"
+  },
+  "ai_memory-site": {
+    "image": "assets/projects/ai_memory-site.webp",
+    "alt": "Concept illustration connecting chatbot conversation bubbles with stored database records",
+    "live": "https://shahariarfahimdev.github.io/ai_memory-site/",
+    "label": "Open live project"
+  },
+  "connect-4-web": {
+    "image": "assets/projects/connect-4-web.webp",
+    "alt": "Concept illustration of a blue Connect Four board with red and yellow discs",
+    "live": "https://shahariarfahimdev.github.io/Connect-4-Web/",
+    "label": "Play game"
+  },
+  "java-swing-calculator": {
+    "image": "assets/projects/java-swing-calculator.webp",
+    "alt": "Concept illustration of a desktop calculator with a display and numeric keypad",
+    "live": "https://shahariarfahimdev.github.io/Java-Swing-Calculator/",
+    "label": "Open live project"
+  },
+  "pnt_seleniumbootcamp_2022": {
+    "image": "assets/projects/pnt_seleniumbootcamp_2022.webp",
+    "alt": "Concept illustration of automated browser testing with a run checklist"
+  },
+  "csharp-oop-class-testing": {
+    "image": "assets/projects/csharp-oop-class-testing.webp",
+    "alt": "Concept illustration of a C sharp class hierarchy"
+  },
+  "chronos-fall": {
+    "image": "assets/projects/chronos-fall.webp",
+    "alt": "Pixel-art concept illustration of a rocky RPG map and a five-minute countdown",
+    "live": "https://shahariarfahimdev.github.io/Chronos-Fall/index.html?v=3",
+    "label": "Play game"
+  },
+  "complete_java": {
+    "image": "assets/projects/complete_java.webp",
+    "alt": "Concept illustration of a Java learning workbook beside a code editor"
+  },
+  "the-last-five-minutes": {
+    "image": "assets/projects/the-last-five-minutes.webp",
+    "alt": "Pixel-art concept illustration of an underground control room with an emergency keypad",
+    "live": "https://shahariarfahimdev.github.io/The-Last-Five-Minutes/",
+    "label": "Play game"
+  },
+  "javabeans-color-preferences": {
+    "image": "assets/projects/javabeans-color-preferences.webp",
+    "alt": "Concept illustration of a web color picker with stacked preference layers"
+  },
+  "pnt_javamidterm_2022": {
+    "image": "assets/projects/pnt_javamidterm_2022.webp",
+    "alt": "Concept illustration of a Java coding exercise with a timer and reference materials"
+  },
+  "pnt_hrsystems_2022": {
+    "image": "assets/projects/pnt_hrsystems_2022.webp",
+    "alt": "Concept illustration of a payroll training dashboard with employee records and net pay"
+  },
+  "stock-market-analysis": {
+    "image": "assets/projects/stock-market-analysis.webp",
+    "alt": "Concept illustration of a market dashboard with a price chart and comparison threshold"
+  },
+  "mybookstore-wish-list": {
+    "image": "assets/projects/mybookstore-wish-list.webp",
+    "alt": "Concept illustration of an online bookstore with books saved to a wish list"
+  },
+  "repository": {
+    "image": "assets/projects/repository.webp",
+    "alt": "Concept illustration of a software repository and organized source files"
+  }
+}
