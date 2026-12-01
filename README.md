@@ -1,6 +1,6 @@
-# SFahim Dev Studio
+# ShahariarFahimDev Studio
 
-[Visit the live portfolio](https://shahariarfahimdev.github.io/sfahim-dev-studio/)
+[Visit the live portfolio](https://shahariarfahimdev.github.io/ShahariarFahimDev-Studio/)
 
 The developer portfolio of Shahariar Fahim, a Computer Systems Technology student at CUNY City Tech. Browse web apps, Java desktop projects, browser games, and interactive previews.
 
@@ -15,7 +15,7 @@ The developer portfolio of Shahariar Fahim, a Computer Systems Technology studen
 
 ## How the site works
 
-The public portfolio uses HTML, CSS, and JavaScript. It includes project filters, source and demo links, a downloadable resume, and appearance settings that are saved in the browser. GitHub Pages publishes the site from the `main` branch. The root page forwards visitors to the portfolio folder so the original site link also continues to work.
+The public portfolio uses HTML, CSS, and JavaScript. It includes project filters, source and demo links, a downloadable resume, and appearance settings that are saved in the browser. GitHub Pages publishes the site from the `main` branch. The root page forwards visitors to the portfolio folder.
 
 To preview locally, run `python -m http.server 8000` from the repository root and open `http://localhost:8000/`. To update the public resume, replace `Shahariar_Fahim_Portfolio/resume.pdf`.
 
