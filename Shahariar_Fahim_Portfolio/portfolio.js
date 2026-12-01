@@ -152,6 +152,7 @@ for (const card of curatedProjects) {
 }
 let pinnedCards = null;
 const filterStatus = document.querySelector('#filter-status');
+const projectToggles = [...document.querySelectorAll('[data-project-toggle]')];
 
 function showProjects(button) {
   for (const filter of filters.querySelectorAll('[data-filter]')) {
@@ -169,13 +170,27 @@ function showProjects(button) {
   }
   const order = category === 'featured' && pinnedCards ? pinnedCards : projectCards;
   for (const card of order) projectGrid.append(card);
-  filterStatus.textContent = visibleCount === 1 ? '1 project shown' : `${visibleCount} projects shown`;
+  filterStatus.textContent = category === 'featured' ? `${visibleCount} featured projects · ${projectCards.length} total` : `${visibleCount} of ${projectCards.length} projects shown`;
+  for (const toggle of projectToggles) {
+    const expanded = category === 'all';
+    toggle.setAttribute('aria-expanded', String(expanded));
+    toggle.textContent = expanded ? 'Collapse to featured ↑' : `Expand all projects (${projectCards.length}) ↓`;
+  }
+  const allFilter = filters.querySelector('[data-filter="all"]');
+  allFilter.textContent = `All projects (${projectCards.length})`;
 }
 
 filters.addEventListener('click', (event) => {
   const button = event.target.closest('[data-filter]');
   if (button) showProjects(button);
 });
+for (const toggle of projectToggles) {
+  toggle.addEventListener('click', () => {
+    const collapse = filters.querySelector('[data-filter="all"]').getAttribute('aria-pressed') === 'true';
+    showProjects(filters.querySelector(collapse ? '[data-filter="featured"]' : '[data-filter="all"]'));
+    if (collapse && toggle.dataset.projectToggle === 'bottom') document.querySelector('#projects-title').scrollIntoView({ block: 'start', behavior: 'instant' });
+  });
+}
 showProjects(filters.querySelector('[aria-pressed="true"]'));
 
 function setProjectHomepage(card, homepage) {
