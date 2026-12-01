@@ -179,7 +179,7 @@ filters.addEventListener('click', (event) => {
 showProjects(filters.querySelector('[aria-pressed="true"]'));
 
 function setProjectHomepage(card, homepage) {
-  if (typeof homepage !== 'string' || !/^https:\/\/[^\s]+$/i.test(homepage)) return;
+  if (typeof homepage !== 'string' || !(/^(https:\/\/[^\s]+|demos\/[a-z-]+\.html)$/i.test(homepage))) return;
   card.dataset.homepage = homepage;
 }
 
@@ -194,7 +194,7 @@ function addRepositoryCard(repo) {
   card.className = 'project-card repository-card';
   card.dataset.mediaKey = key.split('/')[1];
   setProjectHomepage(card, repo.homepage);
-  card.dataset.category = repo.language === 'Java' ? 'java' : 'repository';
+  card.dataset.category = /^(Flappy-Bird|whats-up-bro-game)$/i.test(repo.name) ? 'game' : /^(Java|C#)$/i.test(repo.language) ? 'java' : /^(HTML|JavaScript|TypeScript|CSS)$/i.test(repo.language) ? 'web' : 'repository';
 
   const body = document.createElement('div');
   body.className = 'project-body';
@@ -212,6 +212,7 @@ function addRepositoryCard(repo) {
   const actions = document.createElement('div');
   actions.className = 'card-actions';
   actions.append(makeLink('View on GitHub', 'https://github.com/' + repo.fullName, 'text-link'));
+  if (card.dataset.homepage) actions.append(makeLink(card.dataset.category === 'game' ? 'Play game' : 'Open live project', card.dataset.homepage, 'text-link'));
   body.append(actions);
   card.append(body);
   addExploreButton(card);
