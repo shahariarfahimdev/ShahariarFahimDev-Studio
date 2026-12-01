@@ -666,3 +666,10 @@ dialog::backdrop { background: #151013c9; }
 :root[data-theme="colorful"][data-palette^="night-"] .about-facts article:last-child {
   background: var(--palette-four);
 }
+
+/* Project list expansion controls */
+.project-view-controls { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:0 0 18px; }
+.project-view-controls #filter-status { margin:0; color:var(--muted); font-size:.9rem; }
+.project-view-footer { display:flex; justify-content:center; margin-top:24px; }
+.project-view-controls .button, .project-view-footer .button { cursor:pointer; min-height:44px; }
+@media(max-width:600px){ .project-view-controls .button,.project-view-footer .button{width:100%;} }
