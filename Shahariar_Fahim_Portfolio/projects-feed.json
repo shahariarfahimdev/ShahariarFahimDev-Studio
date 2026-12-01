@@ -39,8 +39,8 @@
       "url": "https://github.com/shahariarfahimdev/Course-Enrollment-Manager",
       "description": "JavaFX course enrollment management system with an interactive dual-panel dashboard, MySQL integration, and real-time course registration.",
       "language": "Java",
-      "homepage": "https://shahariarfahimdev.github.io/Course-Enrollment-Manager/",
-      "linkLabel": "Project showcase"
+      "homepage": "demos/course-enrollment-manager.html",
+      "linkLabel": "Interactive showcase"
     },
     {
       "name": "Student-Course-Registration-System",
@@ -48,8 +48,8 @@
       "url": "https://github.com/shahariarfahimdev/Student-Course-Registration-System",
       "description": "JavaFX-based student course registration and management system with MySQL and JDBC integration.",
       "language": "Java",
-      "homepage": "https://shahariarfahimdev.github.io/Student-Course-Registration-System/",
-      "linkLabel": "Project showcase"
+      "homepage": "demos/student-course-registration-system.html",
+      "linkLabel": "Interactive showcase"
     },
     {
       "name": "Connect-4-Web",
@@ -91,8 +91,8 @@
       "url": "https://github.com/shahariarfahimdev/CSharp-OOP-Class-Testing",
       "description": "Five .NET 10 console projects exploring C# class design, encapsulation, factory methods, and data access stubs.",
       "language": "C#",
-      "homepage": "https://shahariarfahimdev.github.io/CSharp-OOP-Class-Testing/",
-      "linkLabel": "Project showcase"
+      "homepage": "demos/csharp-oop-class-testing.html",
+      "linkLabel": "Interactive showcase"
     },
     {
       "name": "JavaBeans-Color-Preferences",
@@ -100,8 +100,8 @@
       "url": "https://github.com/shahariarfahimdev/JavaBeans-Color-Preferences",
       "description": "A JavaBeans and JSP course project demonstrating color preferences and request, session, and application scope in Tomcat.",
       "language": "Java",
-      "homepage": "https://shahariarfahimdev.github.io/JavaBeans-Color-Preferences/",
-      "linkLabel": "Project showcase"
+      "homepage": "demos/javabeans-color-preferences.html",
+      "linkLabel": "Interactive showcase"
     },
     {
       "name": "react-calendar-2026",
@@ -188,8 +188,8 @@
       "url": "https://github.com/shahariarfahimdev/PNT_SeleniumBootcamp_2022",
       "description": "Java browser-testing bootcamp project using Selenium WebDriver, TestNG, and Maven.",
       "language": "Java",
-      "homepage": "https://shahariarfahimdev.github.io/PNT_SeleniumBootcamp_2022/",
-      "linkLabel": "Project showcase"
+      "homepage": "demos/pnt_seleniumbootcamp_2022.html",
+      "linkLabel": "Interactive showcase"
     },
     {
       "name": "PNT_JavaMidterm_2022",
@@ -197,8 +197,8 @@
       "url": "https://github.com/shahariarfahimdev/PNT_JavaMidterm_2022",
       "description": "Fall 2022 Java midterm coursework and starter materials, with original setup instructions and bundled libraries.",
       "language": "Java",
-      "homepage": "https://shahariarfahimdev.github.io/PNT_JavaMidterm_2022/",
-      "linkLabel": "Project showcase"
+      "homepage": "demos/pnt_javamidterm_2022.html",
+      "linkLabel": "Interactive showcase"
     },
     {
       "name": "Complete_Java",
@@ -206,8 +206,8 @@
       "url": "https://github.com/shahariarfahimdev/Complete_Java",
       "description": "Fall 2022 Java reference examples and exercises for learning the language.",
       "language": "Java",
-      "homepage": "https://shahariarfahimdev.github.io/Complete_Java/",
-      "linkLabel": "Project showcase"
+      "homepage": "demos/complete_java.html",
+      "linkLabel": "Interactive showcase"
     },
     {
       "name": "PNT_HrSystems_2022",
@@ -215,8 +215,8 @@
       "url": "https://github.com/shahariarfahimdev/PNT_HrSystems_2022",
       "description": "Fork of a Java HR systems training project with payroll and net-pay calculation exercises.",
       "language": "Gherkin",
-      "homepage": "https://shahariarfahimdev.github.io/PNT_HrSystems_2022/",
-      "linkLabel": "Project showcase"
+      "homepage": "demos/pnt_hrsystems_2022.html",
+      "linkLabel": "Interactive showcase"
     }
   ]
 }
