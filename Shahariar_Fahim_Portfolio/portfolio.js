@@ -111,9 +111,9 @@ document.querySelector('#project-grid').addEventListener('click', (event) => {
   descriptionElement.textContent = description;
   descriptionElement.hidden = !description;
   dialogLinks.replaceChildren();
-  const liveUrl = media?.live ?? direct?.href ?? card.dataset.homepage;
+  const liveUrl = card.dataset.homepage ?? media?.live ?? direct?.href;
   if (liveUrl) {
-    dialogLinks.append(makeLink(media?.label ?? direct?.textContent.trim() ?? 'Open project website', liveUrl, 'button button-primary'));
+    dialogLinks.append(makeLink(card.dataset.homepage?.startsWith('demos/') ? (card.querySelector('a[href="' + card.dataset.homepage + '"]')?.textContent.trim() || 'Open interactive preview') : media?.label ?? direct?.textContent.trim() ?? 'Open project website', liveUrl, 'button button-primary'));
   }
   if (source) dialogLinks.append(makeLink('View source on GitHub', source.href, 'button button-outline'));
   dialogLinks.hidden = !dialogLinks.childElementCount;
@@ -194,7 +194,7 @@ for (const toggle of projectToggles) {
 showProjects(filters.querySelector('[aria-pressed="true"]'));
 
 function setProjectHomepage(card, homepage) {
-  if (typeof homepage !== 'string' || !(/^(https:\/\/[^\s]+|demos\/[a-z-]+\.html)$/i.test(homepage))) return;
+  if (typeof homepage !== 'string' || !(/^(https:\/\/[^\s]+|demos\/[a-z0-9_-]+\.html)$/i.test(homepage))) return;
   card.dataset.homepage = homepage;
 }
 
