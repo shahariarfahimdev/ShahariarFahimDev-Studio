@@ -4,14 +4,15 @@
 
 The developer portfolio of Shahariar Fahim, a Computer Systems Technology student at CUNY City Tech. Browse web apps, Java desktop projects, browser games, and interactive previews.
 
-## Selected projects
+## Featured engineering projects
 
-| Project | What to explore |
+| Project | Technical highlights |
 | --- | --- |
-| [Smart Elevator](https://github.com/shahariarfahimdev/Smart-Elevator) | A destination-based elevator assignment concept for City Tech |
-| [Student Course Registration](https://github.com/shahariarfahimdev/Student-Course-Registration-System) | A JavaFX registration system backed by MySQL |
-| [FahimOS](https://github.com/shahariarfahimdev/FahimOS-2.0.2) | A browser-based planning and study dashboard |
-| [Connect 4 Web](https://shahariarfahimdev.github.io/Connect-4-Web/) | A playable Connect Four game |
+| [RescueRoute](https://github.com/shahariarfahimdev/RescueRoute) | Java Swing and JavaScript emergency-response simulator with Dijkstra pathfinding, weighted roads and fuel management. |
+| [Smart Elevator](https://github.com/shahariarfahimdev/Smart-Elevator) | Destination-based elevator assignment concept addressing campus transportation efficiency. |
+| [Advanced React Calendar](https://github.com/shahariarfahimdev/Advanced-React-Calendar) | Interactive calendar application built with React, demonstrating component-based frontend development. |
+| [Chronos Fall](https://github.com/shahariarfahimdev/Chronos-Fall) | Five-minute survival RPG featuring exploration, combat and puzzles. |
+| [FahimOS](https://github.com/shahariarfahimdev/FahimOS-2.0.2) | Browser-based productivity dashboard for planning and studying. |
 
 ## How the site works
 
