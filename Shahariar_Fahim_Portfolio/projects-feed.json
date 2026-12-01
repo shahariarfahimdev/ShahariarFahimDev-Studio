@@ -22,7 +22,8 @@
       "url": "https://github.com/shahariarfahimdev/Advanced-React-Calendar",
       "language": "JavaScript",
       "description": "React and Vite calendar with year, month and day views, React Router and current-date highlighting.",
-      "homepage": ""
+      "homepage": "https://shahariarfahimdev.github.io/Advanced-React-Calendar/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "Flappy-Bird",
@@ -37,35 +38,45 @@
       "fullName": "shahariarfahimdev/Course-Enrollment-Manager",
       "url": "https://github.com/shahariarfahimdev/Course-Enrollment-Manager",
       "description": "JavaFX course enrollment management system with an interactive dual-panel dashboard, MySQL integration, and real-time course registration.",
-      "language": "Java"
+      "language": "Java",
+      "homepage": "https://shahariarfahimdev.github.io/Course-Enrollment-Manager/",
+      "linkLabel": "Project showcase"
     },
     {
       "name": "Student-Course-Registration-System",
       "fullName": "shahariarfahimdev/Student-Course-Registration-System",
       "url": "https://github.com/shahariarfahimdev/Student-Course-Registration-System",
       "description": "JavaFX-based student course registration and management system with MySQL and JDBC integration.",
-      "language": "Java"
+      "language": "Java",
+      "homepage": "https://shahariarfahimdev.github.io/Student-Course-Registration-System/",
+      "linkLabel": "Project showcase"
     },
     {
       "name": "Connect-4-Web",
       "fullName": "shahariarfahimdev/Connect-4-Web",
       "url": "https://github.com/shahariarfahimdev/Connect-4-Web",
       "description": "Play Connect 4 against three AI difficulty levels or challenge a friend on the same device.",
-      "language": "HTML"
+      "language": "HTML",
+      "homepage": "https://shahariarfahimdev.github.io/Connect-4-Web/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "Java-Swing-Calculator",
       "fullName": "shahariarfahimdev/Java-Swing-Calculator",
       "url": "https://github.com/shahariarfahimdev/Java-Swing-Calculator",
       "description": "A Java Swing desktop calculator and a browser demo supporting arithmetic, percentages, and decimal input.",
-      "language": "HTML"
+      "language": "HTML",
+      "homepage": "https://shahariarfahimdev.github.io/Java-Swing-Calculator/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "Chronos-Fall",
       "fullName": "shahariarfahimdev/Chronos-Fall",
       "url": "https://github.com/shahariarfahimdev/Chronos-Fall",
       "description": "A browser-based survival RPG with a five-minute timer, five territories, tactical combat, and puzzles.",
-      "language": "HTML"
+      "language": "HTML",
+      "homepage": "https://shahariarfahimdev.github.io/Chronos-Fall/index.html?v=3",
+      "linkLabel": "Open project website"
     },
     {
       "name": "whats-up-bro-game",
@@ -79,14 +90,18 @@
       "fullName": "shahariarfahimdev/CSharp-OOP-Class-Testing",
       "url": "https://github.com/shahariarfahimdev/CSharp-OOP-Class-Testing",
       "description": "Five .NET 10 console projects exploring C# class design, encapsulation, factory methods, and data access stubs.",
-      "language": "C#"
+      "language": "C#",
+      "homepage": "https://shahariarfahimdev.github.io/CSharp-OOP-Class-Testing/",
+      "linkLabel": "Project showcase"
     },
     {
       "name": "JavaBeans-Color-Preferences",
       "fullName": "shahariarfahimdev/JavaBeans-Color-Preferences",
       "url": "https://github.com/shahariarfahimdev/JavaBeans-Color-Preferences",
       "description": "A JavaBeans and JSP course project demonstrating color preferences and request, session, and application scope in Tomcat.",
-      "language": "Java"
+      "language": "Java",
+      "homepage": "https://shahariarfahimdev.github.io/JavaBeans-Color-Preferences/",
+      "linkLabel": "Project showcase"
     },
     {
       "name": "react-calendar-2026",
@@ -100,84 +115,108 @@
       "fullName": "shahariarfahimdev/The-Last-Five-Minutes",
       "url": "https://github.com/shahariarfahimdev/The-Last-Five-Minutes",
       "description": "A five-map RPG Maker MV adventure with a timed escape, puzzles, hidden codes, and a custom JavaScript plugin.",
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "homepage": "https://shahariarfahimdev.github.io/The-Last-Five-Minutes/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "Crazy-Numbers",
       "fullName": "shahariarfahimdev/Crazy-Numbers",
       "url": "https://github.com/shahariarfahimdev/Crazy-Numbers",
       "description": "A JavaScript number and letter generator that displays randomly styled results in a browser grid.",
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "homepage": "https://shahariarfahimdev.github.io/Crazy-Numbers/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "FahimOS-2.0.2",
       "fullName": "shahariarfahimdev/FahimOS-2.0.2",
       "url": "https://github.com/shahariarfahimdev/FahimOS-2.0.2",
       "description": "FahimOS 2.0.2, a productivity dashboard with an integrated planner, study tools, file previews, and JSON backups.",
-      "language": "CSS"
+      "language": "CSS",
+      "homepage": "https://shahariarfahimdev.github.io/FahimOS-2.0.2/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "FahimOS-2.0.1",
       "fullName": "shahariarfahimdev/FahimOS-2.0.1",
       "url": "https://github.com/shahariarfahimdev/FahimOS-2.0.1",
       "description": "FahimOS 2.0.1, a browser-based dashboard for daily planning, schoolwork, journaling, and reminders.",
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "homepage": "https://shahariarfahimdev.github.io/FahimOS-2.0.1/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "FahimOS-2.0",
       "fullName": "shahariarfahimdev/FahimOS-2.0",
       "url": "https://github.com/shahariarfahimdev/FahimOS-2.0",
       "description": "Version 2.0 of a personal dashboard for planning, study, journaling, and browser-based data storage.",
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "homepage": "https://shahariarfahimdev.github.io/FahimOS-2.0/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "fahimOS-1.0",
       "fullName": "shahariarfahimdev/fahimOS-1.0",
       "url": "https://github.com/shahariarfahimdev/fahimOS-1.0",
       "description": "The original Life Command Center, a browser-based planner with daily scheduling, study tools, and local data storage.",
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "homepage": "https://shahariarfahimdev.github.io/fahimOS-1.0/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "ai_memory-site",
       "fullName": "shahariarfahimdev/ai_memory-site",
       "url": "https://github.com/shahariarfahimdev/ai_memory-site",
       "description": "CST 3624 project site explaining a MongoDB-backed memory store for an AI chatbot, with data models, query examples, and screenshots.",
-      "language": "HTML"
+      "language": "HTML",
+      "homepage": "https://shahariarfahimdev.github.io/ai_memory-site/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "Smart-Elevator",
       "fullName": "shahariarfahimdev/Smart-Elevator",
       "url": "https://github.com/shahariarfahimdev/Smart-Elevator",
       "description": "A City Tech project site proposing destination-based elevator assignment to reduce campus congestion.",
-      "language": "HTML"
+      "language": "HTML",
+      "homepage": "https://shahariarfahimdev.github.io/Smart-Elevator/",
+      "linkLabel": "Open project website"
     },
     {
       "name": "PNT_SeleniumBootcamp_2022",
       "fullName": "shahariarfahimdev/PNT_SeleniumBootcamp_2022",
       "url": "https://github.com/shahariarfahimdev/PNT_SeleniumBootcamp_2022",
       "description": "Java browser-testing bootcamp project using Selenium WebDriver, TestNG, and Maven.",
-      "language": "Java"
+      "language": "Java",
+      "homepage": "https://shahariarfahimdev.github.io/PNT_SeleniumBootcamp_2022/",
+      "linkLabel": "Project showcase"
     },
     {
       "name": "PNT_JavaMidterm_2022",
       "fullName": "shahariarfahimdev/PNT_JavaMidterm_2022",
       "url": "https://github.com/shahariarfahimdev/PNT_JavaMidterm_2022",
       "description": "Fall 2022 Java midterm coursework and starter materials, with original setup instructions and bundled libraries.",
-      "language": "Java"
+      "language": "Java",
+      "homepage": "https://shahariarfahimdev.github.io/PNT_JavaMidterm_2022/",
+      "linkLabel": "Project showcase"
     },
     {
       "name": "Complete_Java",
       "fullName": "shahariarfahimdev/Complete_Java",
       "url": "https://github.com/shahariarfahimdev/Complete_Java",
       "description": "Fall 2022 Java reference examples and exercises for learning the language.",
-      "language": "Java"
+      "language": "Java",
+      "homepage": "https://shahariarfahimdev.github.io/Complete_Java/",
+      "linkLabel": "Project showcase"
     },
     {
       "name": "PNT_HrSystems_2022",
       "fullName": "shahariarfahimdev/PNT_HrSystems_2022",
       "url": "https://github.com/shahariarfahimdev/PNT_HrSystems_2022",
       "description": "Fork of a Java HR systems training project with payroll and net-pay calculation exercises.",
-      "language": "Gherkin"
+      "language": "Gherkin",
+      "homepage": "https://shahariarfahimdev.github.io/PNT_HrSystems_2022/",
+      "linkLabel": "Project showcase"
     }
   ]
 }
