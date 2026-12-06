@@ -567,3 +567,14 @@ dialog::backdrop { background: #151013c9; }
 :root[data-theme="colorful"] .button-primary{background:var(--palette-one);color:var(--ink);border-color:var(--strong-line)}
 :root[data-theme="colorful"] .button-primary:hover{background:var(--soft-hover);color:var(--ink)}
 :root[data-theme="colorful"] .filters [aria-pressed="true"]{background:var(--soft);color:var(--ink);border-color:var(--accent)}
+
+/* Separate standard appearance from dark color palettes without visible labels. */
+.theme-options.icon-only{--picker-size:30px;display:flex;flex-direction:column;gap:6px;padding:6px;width:max-content}
+.theme-options.icon-only .mode-group{display:grid;grid-template-columns:repeat(2,1fr);gap:3px;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:2px}
+.theme-options.icon-only .mode-group .appearance-icon{width:100%;height:var(--picker-size)}
+.theme-options.icon-only .mode-group .appearance-icon:has(input:checked){background:var(--soft)}
+.theme-options.icon-only .mode-group .appearance-icon input:checked+span{outline:0;color:var(--accent-deep)}
+.theme-options.icon-only .mode-group .appearance-icon input:focus-visible+span{outline:2px solid var(--ink)}
+.theme-options.icon-only .swatch-group{display:grid;grid-template-columns:repeat(3,var(--picker-size));gap:3px;border-top:1px solid var(--line);padding-top:6px}
+.theme-options.icon-only .swatch-group .appearance-icon{width:var(--picker-size);height:var(--picker-size)}
+@media(pointer:coarse){.theme-options.icon-only{--picker-size:36px}}
