@@ -21,32 +21,35 @@
     const picker = document.querySelector('#theme-picker');
     if (!picker) return;
 
-    picker.querySelector(`input[value="${currentTheme}"]`).checked = true;
+    const iconOnly = !!picker.querySelector('.icon-only');
     const palettePicker = picker.querySelector('.palette-picker');
     const paletteSelect = picker.querySelector('#vibrant-palette');
-    palettePicker.hidden = currentTheme !== 'colorful';
-    const swatches = [...picker.querySelectorAll('input[name="palette"]')];
-    for (const swatch of swatches) swatch.checked = swatch.value === currentPalette;
-    if (paletteSelect) paletteSelect.value = currentPalette;
-    palettePicker.addEventListener('change', (event) => {
+    function sync() {
+      const selected = iconOnly && currentTheme === 'colorful' ? currentPalette : currentTheme;
+      const radio = picker.querySelector('input[name="appearance"][value="' + selected + '"]');
+      if (radio) radio.checked = true;
+      if (palettePicker) palettePicker.hidden = currentTheme !== 'colorful';
+      if (paletteSelect) paletteSelect.value = currentPalette;
+      for (const swatch of picker.querySelectorAll('input[name="palette"]')) swatch.checked = swatch.value === currentPalette;
+    }
+    sync();
+    picker.addEventListener('change', (event) => {
       const value = event.target.value;
-      if (!palettes.includes(value)) return;
-      currentPalette = value;
-      document.documentElement.dataset.palette = value;
-      try { localStorage.setItem(paletteKey, value); } catch {
+      if (palettes.includes(value) && ['appearance', 'palette'].includes(event.target.name)) {
+        currentPalette = value;
+        currentTheme = 'colorful';
+      } else if (event.target.name === 'appearance' && themes.includes(value)) {
+        currentTheme = value;
+      } else return;
+      document.documentElement.dataset.theme = currentTheme;
+      document.documentElement.dataset.palette = currentPalette;
+      try {
+        localStorage.setItem(key, currentTheme);
+        localStorage.setItem(paletteKey, currentPalette);
+      } catch {
         // Appearance still applies when storage is unavailable.
       }
-    });
-    picker.addEventListener('change', (event) => {
-      const theme = event.target.value;
-      if (event.target.name !== 'appearance' || !themes.includes(theme)) return;
-      document.documentElement.dataset.theme = theme;
-      palettePicker.hidden = theme !== 'colorful';
-      try {
-        localStorage.setItem(key, theme);
-      } catch {
-        // The selected appearance is already applied.
-      }
+      sync();
     });
     picker.addEventListener('keydown', (event) => {
       if (event.key !== 'Escape' || !picker.open) return;
