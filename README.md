@@ -13,47 +13,48 @@ Projects are prioritized for software engineering recruiting based on technical 
 | Rank | Repository |
 | ---: | --- |
 | 1 | [RescueRoute](https://github.com/shahariarfahimdev/RescueRoute) |
-| 2 | [Student-Course-Registration-System](https://github.com/shahariarfahimdev/Student-Course-Registration-System) |
-| 3 | [FahimOS-2.0.2](https://github.com/shahariarfahimdev/FahimOS-2.0.2) |
-| 4 | [Advanced-React-Calendar](https://github.com/shahariarfahimdev/Advanced-React-Calendar) |
-| 5 | [Smart-Elevator](https://github.com/shahariarfahimdev/Smart-Elevator) |
-| 6 | [Chronos-Fall](https://github.com/shahariarfahimdev/Chronos-Fall) |
+| 2 | [CUNY-Student-Registration-Portal](https://github.com/shahariarfahimdev/CUNY-Student-Registration-Portal) · [Live demo](https://shahariarfahimdev.github.io/CUNY-Student-Registration-Portal/) |
+| 3 | [Student-Course-Registration-System](https://github.com/shahariarfahimdev/Student-Course-Registration-System) |
+| 4 | [FahimOS-2.0.2](https://github.com/shahariarfahimdev/FahimOS-2.0.2) |
+| 5 | [Advanced-React-Calendar](https://github.com/shahariarfahimdev/Advanced-React-Calendar) |
+| 6 | [Smart-Elevator](https://github.com/shahariarfahimdev/Smart-Elevator) |
+| 7 | [Chronos-Fall](https://github.com/shahariarfahimdev/Chronos-Fall) |
 
 ### Applied systems, games and prototypes
 
 | Rank | Repository |
 | ---: | --- |
-| 7 | [The-Last-Five-Minutes](https://github.com/shahariarfahimdev/The-Last-Five-Minutes) |
-| 8 | [ai_memory-site](https://github.com/shahariarfahimdev/ai_memory-site) |
-| 9 | [GreenMarket-Connect](https://github.com/shahariarfahimdev/GreenMarket-Connect) |
-| 10 | [Course-Enrollment-Manager](https://github.com/shahariarfahimdev/Course-Enrollment-Manager) |
-| 11 | [CSharp-OOP-Class-Testing](https://github.com/shahariarfahimdev/CSharp-OOP-Class-Testing) |
-| 12 | [JavaBeans-Color-Preferences](https://github.com/shahariarfahimdev/JavaBeans-Color-Preferences) |
-| 13 | [Connect-4-Web](https://github.com/shahariarfahimdev/Connect-4-Web) |
-| 14 | [JavaFX-SceneBuilder-UI](https://github.com/shahariarfahimdev/JavaFX-SceneBuilder-UI) |
-| 15 | [PNT_SeleniumBootcamp_2022](https://github.com/shahariarfahimdev/PNT_SeleniumBootcamp_2022) |
+| 8 | [The-Last-Five-Minutes](https://github.com/shahariarfahimdev/The-Last-Five-Minutes) |
+| 9 | [ai_memory-site](https://github.com/shahariarfahimdev/ai_memory-site) |
+| 10 | [GreenMarket-Connect](https://github.com/shahariarfahimdev/GreenMarket-Connect) |
+| 11 | [Course-Enrollment-Manager](https://github.com/shahariarfahimdev/Course-Enrollment-Manager) |
+| 12 | [CSharp-OOP-Class-Testing](https://github.com/shahariarfahimdev/CSharp-OOP-Class-Testing) |
+| 13 | [JavaBeans-Color-Preferences](https://github.com/shahariarfahimdev/JavaBeans-Color-Preferences) |
+| 14 | [Connect-4-Web](https://github.com/shahariarfahimdev/Connect-4-Web) |
+| 15 | [JavaFX-SceneBuilder-UI](https://github.com/shahariarfahimdev/JavaFX-SceneBuilder-UI) |
+| 16 | [PNT_SeleniumBootcamp_2022](https://github.com/shahariarfahimdev/PNT_SeleniumBootcamp_2022) |
 
 ### Additional web and programming projects
 
 | Rank | Repository |
 | ---: | --- |
-| 16 | [react-calendar-2026](https://github.com/shahariarfahimdev/react-calendar-2026) |
-| 17 | [Java-Swing-Calculator](https://github.com/shahariarfahimdev/Java-Swing-Calculator) |
-| 18 | [Flappy-Bird](https://github.com/shahariarfahimdev/Flappy-Bird) |
-| 19 | [Connect-Four-Basic](https://github.com/shahariarfahimdev/Connect-Four-Basic) |
-| 20 | [whats-up-bro-game](https://github.com/shahariarfahimdev/whats-up-bro-game) |
-| 21 | [Crazy-Numbers](https://github.com/shahariarfahimdev/Crazy-Numbers) |
+| 17 | [react-calendar-2026](https://github.com/shahariarfahimdev/react-calendar-2026) |
+| 18 | [Java-Swing-Calculator](https://github.com/shahariarfahimdev/Java-Swing-Calculator) |
+| 19 | [Flappy-Bird](https://github.com/shahariarfahimdev/Flappy-Bird) |
+| 20 | [Connect-Four-Basic](https://github.com/shahariarfahimdev/Connect-Four-Basic) |
+| 21 | [whats-up-bro-game](https://github.com/shahariarfahimdev/whats-up-bro-game) |
+| 22 | [Crazy-Numbers](https://github.com/shahariarfahimdev/Crazy-Numbers) |
 
 ### Earlier releases and learning archive
 
 | Rank | Repository |
 | ---: | --- |
-| 22 | [FahimOS-2.0.1](https://github.com/shahariarfahimdev/FahimOS-2.0.1) |
-| 23 | [FahimOS-2.0](https://github.com/shahariarfahimdev/FahimOS-2.0) |
-| 24 | [fahimOS-1.0](https://github.com/shahariarfahimdev/fahimOS-1.0) |
-| 25 | [Complete_Java](https://github.com/shahariarfahimdev/Complete_Java) |
-| 26 | [PNT_JavaMidterm_2022](https://github.com/shahariarfahimdev/PNT_JavaMidterm_2022) |
-| 27 | [PNT_HrSystems_2022](https://github.com/shahariarfahimdev/PNT_HrSystems_2022) |
+| 23 | [FahimOS-2.0.1](https://github.com/shahariarfahimdev/FahimOS-2.0.1) |
+| 24 | [FahimOS-2.0](https://github.com/shahariarfahimdev/FahimOS-2.0) |
+| 25 | [fahimOS-1.0](https://github.com/shahariarfahimdev/fahimOS-1.0) |
+| 26 | [Complete_Java](https://github.com/shahariarfahimdev/Complete_Java) |
+| 27 | [PNT_JavaMidterm_2022](https://github.com/shahariarfahimdev/PNT_JavaMidterm_2022) |
+| 28 | [PNT_HrSystems_2022](https://github.com/shahariarfahimdev/PNT_HrSystems_2022) |
 
 ## How the site works
 
