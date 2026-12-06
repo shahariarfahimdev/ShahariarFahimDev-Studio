@@ -7,8 +7,8 @@
   <meta name="description" content="Explore the software-development projects of Shahariar Fahim, a City Tech student in Queens, New York.">
   <title>Shahariar Fahim | Software Development Portfolio</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <script src="theme.js?v=20261206-2"></script>
-  <link rel="stylesheet" href="styles.css?v=20261206-2">
+  <script src="theme.js?v=20261206-3"></script>
+  <link rel="stylesheet" href="styles.css?v=20261206-3">
   <script src="portfolio.js?v=20261206-1" defer></script>
 </head>
 <body>
@@ -31,25 +31,19 @@
           <summary aria-label="Appearance" title="Appearance">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor" stroke="none"/></svg>
           </summary>
-          <fieldset class="theme-options">
+          <fieldset class="theme-options icon-only">
             <legend class="sr-only">Choose appearance</legend>
-            <label><input type="radio" name="appearance" value="dark" aria-label="Dark" checked><span>Dark</span></label>
-            <label><input type="radio" name="appearance" value="light" aria-label="Light"><span>Light</span></label>
-            <label><input type="radio" name="appearance" value="colorful" aria-label="Vibrant"><span>Vibrant</span></label>
-            <div class="palette-picker" hidden>
-              <span class="palette-caption" id="palette-label">Dark palettes</span>
-              <div class="palette-grid" role="group" aria-labelledby="palette-label">
-                <label class="palette-swatch" title="Midnight Prism"><input type="radio" name="palette" value="prism" aria-label="Midnight Prism"><span class="palette-dot" style="--swatch-dark:#41203f;--swatch-accent:#d7a0ee" aria-hidden="true"></span></label>
-                <label class="palette-swatch" title="Dark Sunset"><input type="radio" name="palette" value="sunset" aria-label="Dark Sunset"><span class="palette-dot" style="--swatch-dark:#492326;--swatch-accent:#f0a186" aria-hidden="true"></span></label>
-                <label class="palette-swatch" title="Deep Ocean"><input type="radio" name="palette" value="ocean" aria-label="Deep Ocean"><span class="palette-dot" style="--swatch-dark:#10363e;--swatch-accent:#8fd7e9" aria-hidden="true"></span></label>
-                <label class="palette-swatch" title="Black Orchid"><input type="radio" name="palette" value="orchid" aria-label="Black Orchid"><span class="palette-dot" style="--swatch-dark:#44204e;--swatch-accent:#e1a6ef" aria-hidden="true"></span></label>
-                <label class="palette-swatch" title="Dark Gold"><input type="radio" name="palette" value="citrus" aria-label="Dark Gold"><span class="palette-dot" style="--swatch-dark:#413315;--swatch-accent:#e7cf79" aria-hidden="true"></span></label>
-                <label class="palette-swatch" title="Midnight Aurora"><input type="radio" name="palette" value="aurora" aria-label="Midnight Aurora"><span class="palette-dot" style="--swatch-dark:#2c254b;--swatch-accent:#b9b7ff" aria-hidden="true"></span></label>
-                <label class="palette-swatch" title="Neon Night"><input type="radio" name="palette" value="night-neon" aria-label="Neon Night"><span class="palette-dot" style="--swatch-dark:#35123d;--swatch-accent:#d8b5ff" aria-hidden="true"></span></label>
-                <label class="palette-swatch" title="Midnight Forest"><input type="radio" name="palette" value="night-forest" aria-label="Midnight Forest"><span class="palette-dot" style="--swatch-dark:#163d30;--swatch-accent:#91ebba" aria-hidden="true"></span></label>
-                <label class="palette-swatch" title="Ember Eclipse"><input type="radio" name="palette" value="night-ember" aria-label="Ember Eclipse"><span class="palette-dot" style="--swatch-dark:#41222a;--swatch-accent:#ffb18f" aria-hidden="true"></span></label>
-              </div>
-            </div>
+            <label class="appearance-icon" title="Dark"><input type="radio" name="appearance" value="dark" aria-label="Dark" checked><span class="mode-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 14.1A9 9 0 0 1 9.9 3.2 9 9 0 1 0 20.8 14.1Z"/></svg></span></label>
+            <label class="appearance-icon" title="Light"><input type="radio" name="appearance" value="light" aria-label="Light"><span class="mode-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span></label>
+            <label class="appearance-icon palette-swatch" title="Midnight Prism"><input type="radio" name="appearance" value="prism" aria-label="Midnight Prism"><span class="palette-dot" style="--swatch-dark:#4b285e" aria-hidden="true"></span></label>
+            <label class="appearance-icon palette-swatch" title="Dark Sunset"><input type="radio" name="appearance" value="sunset" aria-label="Dark Sunset"><span class="palette-dot" style="--swatch-dark:#7a3031" aria-hidden="true"></span></label>
+            <label class="appearance-icon palette-swatch" title="Deep Ocean"><input type="radio" name="appearance" value="ocean" aria-label="Deep Ocean"><span class="palette-dot" style="--swatch-dark:#164655" aria-hidden="true"></span></label>
+            <label class="appearance-icon palette-swatch" title="Black Orchid"><input type="radio" name="appearance" value="orchid" aria-label="Black Orchid"><span class="palette-dot" style="--swatch-dark:#54206d" aria-hidden="true"></span></label>
+            <label class="appearance-icon palette-swatch" title="Dark Gold"><input type="radio" name="appearance" value="citrus" aria-label="Dark Gold"><span class="palette-dot" style="--swatch-dark:#665018" aria-hidden="true"></span></label>
+            <label class="appearance-icon palette-swatch" title="Midnight Aurora"><input type="radio" name="appearance" value="aurora" aria-label="Midnight Aurora"><span class="palette-dot" style="--swatch-dark:#35316b" aria-hidden="true"></span></label>
+            <label class="appearance-icon palette-swatch" title="Neon Night"><input type="radio" name="appearance" value="night-neon" aria-label="Neon Night"><span class="palette-dot" style="--swatch-dark:#70245e" aria-hidden="true"></span></label>
+            <label class="appearance-icon palette-swatch" title="Midnight Forest"><input type="radio" name="appearance" value="night-forest" aria-label="Midnight Forest"><span class="palette-dot" style="--swatch-dark:#24553d" aria-hidden="true"></span></label>
+            <label class="appearance-icon palette-swatch" title="Ember Eclipse"><input type="radio" name="appearance" value="night-ember" aria-label="Ember Eclipse"><span class="palette-dot" style="--swatch-dark:#723b23" aria-hidden="true"></span></label>
           </fieldset>
         </details>
       </div>
