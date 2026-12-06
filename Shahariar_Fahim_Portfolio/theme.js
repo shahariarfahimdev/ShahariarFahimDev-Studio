@@ -25,13 +25,15 @@
     const palettePicker = picker.querySelector('.palette-picker');
     const paletteSelect = picker.querySelector('#vibrant-palette');
     palettePicker.hidden = currentTheme !== 'colorful';
-    paletteSelect.value = currentPalette;
-    paletteSelect.addEventListener('change', () => {
-      if (!palettes.includes(paletteSelect.value)) return;
-      document.documentElement.dataset.palette = paletteSelect.value;
-      try {
-        localStorage.setItem(paletteKey, paletteSelect.value);
-      } catch {
+    const swatches = [...picker.querySelectorAll('input[name="palette"]')];
+    for (const swatch of swatches) swatch.checked = swatch.value === currentPalette;
+    if (paletteSelect) paletteSelect.value = currentPalette;
+    palettePicker.addEventListener('change', (event) => {
+      const value = event.target.value;
+      if (!palettes.includes(value)) return;
+      currentPalette = value;
+      document.documentElement.dataset.palette = value;
+      try { localStorage.setItem(paletteKey, value); } catch {
         // Appearance still applies when storage is unavailable.
       }
     });
