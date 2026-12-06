@@ -7,8 +7,8 @@
   <meta name="description" content="Explore the software-development projects of Shahariar Fahim, a City Tech student in Queens, New York.">
   <title>Shahariar Fahim | Software Development Portfolio</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <script src="theme.js"></script>
-  <link rel="stylesheet" href="styles.css?v=20261201-4">
+  <script src="theme.js?v=20261206-2"></script>
+  <link rel="stylesheet" href="styles.css?v=20261206-2">
   <script src="portfolio.js?v=20261206-1" defer></script>
 </head>
 <body>
@@ -37,20 +37,18 @@
             <label><input type="radio" name="appearance" value="light" aria-label="Light"><span>Light</span></label>
             <label><input type="radio" name="appearance" value="colorful" aria-label="Vibrant"><span>Vibrant</span></label>
             <div class="palette-picker" hidden>
-              <label for="vibrant-palette">Vibrant palette</label>
-              <select id="vibrant-palette" name="palette" aria-label="Vibrant palette">
-                <option value="prism">Prism</option>
-                <option value="sunset">Sunset</option>
-                <option value="ocean">Ocean</option>
-                <option value="orchid">Orchid</option>
-                <option value="citrus">Citrus</option>
-                <option value="aurora">Aurora</option>
-                <optgroup label="Darker palettes">
-                  <option value="night-neon">Neon Night</option>
-                  <option value="night-forest">Midnight Forest</option>
-                  <option value="night-ember">Ember Eclipse</option>
-                </optgroup>
-              </select>
+              <span class="palette-caption" id="palette-label">Dark palettes</span>
+              <div class="palette-grid" role="group" aria-labelledby="palette-label">
+                <label class="palette-swatch" title="Midnight Prism"><input type="radio" name="palette" value="prism" aria-label="Midnight Prism"><span class="palette-dot" style="--swatch-dark:#41203f;--swatch-accent:#d7a0ee" aria-hidden="true"></span></label>
+                <label class="palette-swatch" title="Dark Sunset"><input type="radio" name="palette" value="sunset" aria-label="Dark Sunset"><span class="palette-dot" style="--swatch-dark:#492326;--swatch-accent:#f0a186" aria-hidden="true"></span></label>
+                <label class="palette-swatch" title="Deep Ocean"><input type="radio" name="palette" value="ocean" aria-label="Deep Ocean"><span class="palette-dot" style="--swatch-dark:#10363e;--swatch-accent:#8fd7e9" aria-hidden="true"></span></label>
+                <label class="palette-swatch" title="Black Orchid"><input type="radio" name="palette" value="orchid" aria-label="Black Orchid"><span class="palette-dot" style="--swatch-dark:#44204e;--swatch-accent:#e1a6ef" aria-hidden="true"></span></label>
+                <label class="palette-swatch" title="Dark Gold"><input type="radio" name="palette" value="citrus" aria-label="Dark Gold"><span class="palette-dot" style="--swatch-dark:#413315;--swatch-accent:#e7cf79" aria-hidden="true"></span></label>
+                <label class="palette-swatch" title="Midnight Aurora"><input type="radio" name="palette" value="aurora" aria-label="Midnight Aurora"><span class="palette-dot" style="--swatch-dark:#2c254b;--swatch-accent:#b9b7ff" aria-hidden="true"></span></label>
+                <label class="palette-swatch" title="Neon Night"><input type="radio" name="palette" value="night-neon" aria-label="Neon Night"><span class="palette-dot" style="--swatch-dark:#35123d;--swatch-accent:#d8b5ff" aria-hidden="true"></span></label>
+                <label class="palette-swatch" title="Midnight Forest"><input type="radio" name="palette" value="night-forest" aria-label="Midnight Forest"><span class="palette-dot" style="--swatch-dark:#163d30;--swatch-accent:#91ebba" aria-hidden="true"></span></label>
+                <label class="palette-swatch" title="Ember Eclipse"><input type="radio" name="palette" value="night-ember" aria-label="Ember Eclipse"><span class="palette-dot" style="--swatch-dark:#41222a;--swatch-accent:#ffb18f" aria-hidden="true"></span></label>
+              </div>
             </div>
           </fieldset>
         </details>
