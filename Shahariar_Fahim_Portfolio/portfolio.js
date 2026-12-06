@@ -168,7 +168,8 @@ function showProjects(button) {
     card.hidden = !matches;
     if (matches) visibleCount += 1;
   }
-  const order = category === 'featured' && pinnedCards ? pinnedCards : projectCards;
+  // Preserve the curated engineering-impact order even when the GitHub pin feed has a different order.
+  const order = projectCards;
   for (const card of order) projectGrid.append(card);
   filterStatus.textContent = category === 'featured' ? `${visibleCount} featured projects · ${projectCards.length} total` : `${visibleCount} of ${projectCards.length} projects shown`;
   for (const toggle of projectToggles) {
