@@ -1,6 +1,6 @@
 # ShahariarFahimDev Studio
 
-[Visit the live portfolio](https://shahariarfahimdev.github.io/ShahariarFahimDev-Studio/)
+[Visit the live portfolio](https://shahariarfahimdev.github.io/ShahariarFahimDev-Studio/Shahariar_Fahim_Portfolio/)
 
 The developer portfolio of Shahariar Fahim, a Computer Systems Technology student at CUNY City Tech. Browse web apps, Java desktop projects, browser games, and interactive previews.
 
@@ -12,49 +12,52 @@ Projects are prioritized for software engineering recruiting based on technical 
 
 | Rank | Repository |
 | ---: | --- |
-| 1 | [RescueRoute](https://github.com/shahariarfahimdev/RescueRoute) |
-| 2 | [CUNY-Student-Registration-Portal](https://github.com/shahariarfahimdev/CUNY-Student-Registration-Portal) · [Live demo](https://shahariarfahimdev.github.io/CUNY-Student-Registration-Portal/) |
-| 3 | [Student-Course-Registration-System](https://github.com/shahariarfahimdev/Student-Course-Registration-System) |
-| 4 | [FahimOS-2.0.2](https://github.com/shahariarfahimdev/FahimOS-2.0.2) |
-| 5 | [Advanced-React-Calendar](https://github.com/shahariarfahimdev/Advanced-React-Calendar) |
-| 6 | [Smart-Elevator](https://github.com/shahariarfahimdev/Smart-Elevator) |
-| 7 | [Chronos-Fall](https://github.com/shahariarfahimdev/Chronos-Fall) |
+| 1 | [FahimX Terminal](https://github.com/shahariarfahimdev/fahimx-terminal) · [Open browser sandbox](https://fahimx-terminal.vercel.app) |
+| 2 | [RescueRoute](https://github.com/shahariarfahimdev/RescueRoute) |
+| 3 | [Advanced React Calendar V2](https://github.com/shahariarfahimdev/Advanced-React-Calendar-V2) · [Open calendar](https://shahariarfahimdev.github.io/Advanced-React-Calendar-V2/) |
+| 4 | [CUNY-Student-Registration-Portal](https://github.com/shahariarfahimdev/CUNY-Student-Registration-Portal) · [Live demo](https://shahariarfahimdev.github.io/CUNY-Student-Registration-Portal/) |
+| 5 | [Student-Course-Registration-System](https://github.com/shahariarfahimdev/Student-Course-Registration-System) |
+| 6 | [FahimOS-2.0.2](https://github.com/shahariarfahimdev/FahimOS-2.0.2) |
+| 7 | [Advanced-React-Calendar](https://github.com/shahariarfahimdev/Advanced-React-Calendar) |
+| 8 | [Smart-Elevator](https://github.com/shahariarfahimdev/Smart-Elevator) |
+| 9 | [Chronos-Fall](https://github.com/shahariarfahimdev/Chronos-Fall) |
 
 ### Applied systems, games and prototypes
 
 | Rank | Repository |
 | ---: | --- |
-| 8 | [The-Last-Five-Minutes](https://github.com/shahariarfahimdev/The-Last-Five-Minutes) |
-| 9 | [ai_memory-site](https://github.com/shahariarfahimdev/ai_memory-site) |
-| 10 | [GreenMarket-Connect](https://github.com/shahariarfahimdev/GreenMarket-Connect) |
-| 11 | [Course-Enrollment-Manager](https://github.com/shahariarfahimdev/Course-Enrollment-Manager) |
-| 12 | [CSharp-OOP-Class-Testing](https://github.com/shahariarfahimdev/CSharp-OOP-Class-Testing) |
-| 13 | [JavaBeans-Color-Preferences](https://github.com/shahariarfahimdev/JavaBeans-Color-Preferences) |
-| 14 | [Connect-4-Web](https://github.com/shahariarfahimdev/Connect-4-Web) |
-| 15 | [JavaFX-SceneBuilder-UI](https://github.com/shahariarfahimdev/JavaFX-SceneBuilder-UI) |
-| 16 | [PNT_SeleniumBootcamp_2022](https://github.com/shahariarfahimdev/PNT_SeleniumBootcamp_2022) |
+| 10 | [Cloud Certification Academy](https://github.com/FahimX/Cloud-Cert-Academy) · [Open study app](https://cloud-cert-academy.vercel.app/) |
+| 11 | [G-23 Exam Master](https://github.com/FahimX/G23-Exam-Master) · [Open study app](https://fahimx.github.io/G23-Exam-Master/) |
+| 12 | [ai_memory-site](https://github.com/shahariarfahimdev/ai_memory-site) |
+| 13 | [GreenMarket-Connect](https://github.com/shahariarfahimdev/GreenMarket-Connect) |
+| 14 | [Course-Enrollment-Manager](https://github.com/shahariarfahimdev/Course-Enrollment-Manager) |
+| 15 | [CSharp-OOP-Class-Testing](https://github.com/shahariarfahimdev/CSharp-OOP-Class-Testing) |
+| 16 | [JavaBeans-Color-Preferences](https://github.com/shahariarfahimdev/JavaBeans-Color-Preferences) |
+| 17 | [Connect-4-Web](https://github.com/shahariarfahimdev/Connect-4-Web) |
+| 18 | [JavaFX-SceneBuilder-UI](https://github.com/shahariarfahimdev/JavaFX-SceneBuilder-UI) |
+| 19 | [PNT_SeleniumBootcamp_2022](https://github.com/shahariarfahimdev/PNT_SeleniumBootcamp_2022) |
 
 ### Additional web and programming projects
 
 | Rank | Repository |
 | ---: | --- |
-| 17 | [react-calendar-2026](https://github.com/shahariarfahimdev/react-calendar-2026) |
-| 18 | [Java-Swing-Calculator](https://github.com/shahariarfahimdev/Java-Swing-Calculator) |
-| 19 | [Flappy-Bird](https://github.com/shahariarfahimdev/Flappy-Bird) |
-| 20 | [Connect-Four-Basic](https://github.com/shahariarfahimdev/Connect-Four-Basic) |
-| 21 | [whats-up-bro-game](https://github.com/shahariarfahimdev/whats-up-bro-game) |
-| 22 | [Crazy-Numbers](https://github.com/shahariarfahimdev/Crazy-Numbers) |
+| 20 | [react-calendar-2026](https://github.com/shahariarfahimdev/react-calendar-2026) |
+| 21 | [Java-Swing-Calculator](https://github.com/shahariarfahimdev/Java-Swing-Calculator) |
+| 22 | [Flappy-Bird](https://github.com/shahariarfahimdev/Flappy-Bird) |
+| 23 | [Connect-Four-Basic](https://github.com/shahariarfahimdev/Connect-Four-Basic) |
+| 24 | [whats-up-bro-game](https://github.com/shahariarfahimdev/whats-up-bro-game) |
+| 25 | [Crazy-Numbers](https://github.com/shahariarfahimdev/Crazy-Numbers) |
 
 ### Earlier releases and learning archive
 
 | Rank | Repository |
 | ---: | --- |
-| 23 | [FahimOS-2.0.1](https://github.com/shahariarfahimdev/FahimOS-2.0.1) |
-| 24 | [FahimOS-2.0](https://github.com/shahariarfahimdev/FahimOS-2.0) |
-| 25 | [fahimOS-1.0](https://github.com/shahariarfahimdev/fahimOS-1.0) |
-| 26 | [Complete_Java](https://github.com/shahariarfahimdev/Complete_Java) |
-| 27 | [PNT_JavaMidterm_2022](https://github.com/shahariarfahimdev/PNT_JavaMidterm_2022) |
-| 28 | [PNT_HrSystems_2022](https://github.com/shahariarfahimdev/PNT_HrSystems_2022) |
+| 26 | [FahimOS-2.0.1](https://github.com/shahariarfahimdev/FahimOS-2.0.1) |
+| 27 | [FahimOS-2.0](https://github.com/shahariarfahimdev/FahimOS-2.0) |
+| 28 | [fahimOS-1.0](https://github.com/shahariarfahimdev/fahimOS-1.0) |
+| 29 | [Complete_Java](https://github.com/shahariarfahimdev/Complete_Java) |
+| 30 | [PNT_JavaMidterm_2022](https://github.com/shahariarfahimdev/PNT_JavaMidterm_2022) |
+| 31 | [PNT_HrSystems_2022](https://github.com/shahariarfahimdev/PNT_HrSystems_2022) |
 
 ## How the site works
 

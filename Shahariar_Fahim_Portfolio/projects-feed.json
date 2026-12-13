@@ -1,11 +1,10 @@
 {
   "pins": [
+    "shahariarfahimdev/fahimx-terminal",
     "shahariarfahimdev/RescueRoute",
-    "shahariarfahimdev/Advanced-React-Calendar",
-    "shahariarfahimdev/Smart-Elevator",
-    "shahariarfahimdev/Student-Course-Registration-System",
+    "shahariarfahimdev/Advanced-React-Calendar-V2",
     "shahariarfahimdev/FahimOS-2.0.2",
-    "shahariarfahimdev/Chronos-Fall"
+    "FahimX/Cloud-Cert-Academy"
   ],
   "repositories": [
     {
@@ -111,15 +110,6 @@
       "language": "JavaScript"
     },
     {
-      "name": "The-Last-Five-Minutes",
-      "fullName": "shahariarfahimdev/The-Last-Five-Minutes",
-      "url": "https://github.com/shahariarfahimdev/The-Last-Five-Minutes",
-      "description": "A five-map RPG Maker MV adventure with a timed escape, puzzles, hidden codes, and a custom JavaScript plugin.",
-      "language": "JavaScript",
-      "homepage": "https://shahariarfahimdev.github.io/The-Last-Five-Minutes/",
-      "linkLabel": "Open project website"
-    },
-    {
       "name": "Crazy-Numbers",
       "fullName": "shahariarfahimdev/Crazy-Numbers",
       "url": "https://github.com/shahariarfahimdev/Crazy-Numbers",
@@ -217,6 +207,42 @@
       "language": "Gherkin",
       "homepage": "demos/pnt_hrsystems_2022.html",
       "linkLabel": "Interactive showcase"
+    },
+    {
+      "name": "FahimX Terminal",
+      "fullName": "shahariarfahimdev/fahimx-terminal",
+      "language": "TypeScript",
+      "description": "Browser command sandbox with interactive CLI lessons, command references, and cross-shell translation.",
+      "homepage": "https://fahimx-terminal.vercel.app",
+      "linkLabel": "Open browser sandbox",
+      "url": "https://github.com/shahariarfahimdev/fahimx-terminal"
+    },
+    {
+      "name": "Advanced React Calendar V2",
+      "fullName": "shahariarfahimdev/Advanced-React-Calendar-V2",
+      "language": "JavaScript",
+      "description": "React calendar with year, month, and day views, recurring U.S. holidays, and a Today shortcut.",
+      "homepage": "https://shahariarfahimdev.github.io/Advanced-React-Calendar-V2/",
+      "linkLabel": "Open calendar",
+      "url": "https://github.com/shahariarfahimdev/Advanced-React-Calendar-V2"
+    },
+    {
+      "name": "Cloud Certification Academy",
+      "fullName": "FahimX/Cloud-Cert-Academy",
+      "language": "TypeScript",
+      "description": "Independent AWS CLF-C02 and Microsoft Azure AI-200 practice with guided labs, flashcards, and exams.",
+      "homepage": "https://cloud-cert-academy.vercel.app/",
+      "linkLabel": "Open study app",
+      "url": "https://github.com/FahimX/Cloud-Cert-Academy"
+    },
+    {
+      "name": "G-23 Exam Master",
+      "fullName": "FahimX/G23-Exam-Master",
+      "language": "JavaScript",
+      "description": "Independent FDNY G-23 study app with timed mocks, flashcards, and progress tracking.",
+      "homepage": "https://fahimx.github.io/G23-Exam-Master/",
+      "linkLabel": "Open study app",
+      "url": "https://github.com/FahimX/G23-Exam-Master"
     }
   ]
 }
