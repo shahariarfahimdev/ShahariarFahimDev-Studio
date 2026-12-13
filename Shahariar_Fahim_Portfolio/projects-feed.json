@@ -3,6 +3,7 @@
     "shahariarfahimdev/fahimx-terminal",
     "shahariarfahimdev/RescueRoute",
     "shahariarfahimdev/Advanced-React-Calendar-V2",
+    "shahariarfahimdev/CUNY-Student-Registration-Portal",
     "shahariarfahimdev/FahimOS-2.0.2",
     "FahimX/Cloud-Cert-Academy"
   ],
@@ -243,6 +244,42 @@
       "homepage": "https://fahimx.github.io/G23-Exam-Master/",
       "linkLabel": "Open study app",
       "url": "https://github.com/FahimX/G23-Exam-Master"
+    },
+    {
+      "name": "CUNY Student Registration Portal",
+      "fullName": "shahariarfahimdev/CUNY-Student-Registration-Portal",
+      "language": "Java",
+      "description": "Java Servlet, JSP, and MySQL registration project with a separate browser showcase.",
+      "homepage": "https://shahariarfahimdev.github.io/CUNY-Student-Registration-Portal/",
+      "linkLabel": "Open browser showcase",
+      "url": "https://github.com/shahariarfahimdev/CUNY-Student-Registration-Portal"
+    },
+    {
+      "name": "GreenMarket Connect",
+      "fullName": "shahariarfahimdev/GreenMarket-Connect",
+      "language": "HTML",
+      "description": "Airtable prototype for managing vendors, market dates, booth assignments, and attendance.",
+      "homepage": "https://shahariarfahimdev.github.io/GreenMarket-Connect/",
+      "linkLabel": "View project",
+      "url": "https://github.com/shahariarfahimdev/GreenMarket-Connect"
+    },
+    {
+      "name": "JavaFX SceneBuilder UI",
+      "fullName": "shahariarfahimdev/JavaFX-SceneBuilder-UI",
+      "language": "HTML",
+      "description": "JavaFX layout study using FXML, TilePane, and FlowPane, with an interactive browser recreation.",
+      "homepage": "https://shahariarfahimdev.github.io/JavaFX-SceneBuilder-UI/",
+      "linkLabel": "Open browser recreation",
+      "url": "https://github.com/shahariarfahimdev/JavaFX-SceneBuilder-UI"
+    },
+    {
+      "name": "Connect Four Basic",
+      "fullName": "shahariarfahimdev/Connect-Four-Basic",
+      "language": "JavaScript",
+      "description": "Two-player browser Connect Four with keyboard controls, win detection, and a session scoreboard.",
+      "homepage": "https://shahariarfahimdev.github.io/Connect-Four-Basic/",
+      "linkLabel": "Play in browser",
+      "url": "https://github.com/shahariarfahimdev/Connect-Four-Basic"
     }
   ]
 }
