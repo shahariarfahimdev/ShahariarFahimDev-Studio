@@ -20,8 +20,8 @@ const projects = {
   game: {
     title: 'The Last Five Minutes',
     category: 'Game development',
-    description: 'An RPG Maker MV adventure that combines pursuit, puzzle sequences, and an emergency countdown. A JavaScript plugin powers Shadowfang’s pursuit, the timer, and the ending screens.',
-    preview: mapPreview,
+    description: 'A cinematic RPG Maker MV adventure with randomized puzzle clues, combat, checkpoints, and a five-minute finale.',
+    preview: null,
   },
   calendar: {
     title: 'React Calendar 2026',
@@ -111,6 +111,7 @@ document.querySelector('#project-grid').addEventListener('click', (event) => {
   descriptionElement.textContent = description;
   descriptionElement.hidden = !description;
   dialogLinks.replaceChildren();
+  if (card.dataset.vercel && card.dataset.vercel !== card.dataset.homepage) dialogLinks.append(makeLink('Open on Vercel', card.dataset.vercel, 'button button-outline'));
   const liveUrl = card.dataset.homepage ?? media?.live ?? direct?.href;
   if (liveUrl) {
     dialogLinks.append(makeLink(card.dataset.homepage?.startsWith('demos/') ? (card.querySelector('a[href="' + card.dataset.homepage + '"]')?.textContent.trim() || 'Open interactive preview') : media?.label ?? direct?.textContent.trim() ?? 'Open project website', liveUrl, 'button button-primary'));
@@ -169,7 +170,7 @@ function showProjects(button) {
     if (matches) visibleCount += 1;
   }
   // Preserve the curated engineering-impact order even when the GitHub pin feed has a different order.
-  const order = projectCards;
+  const order = category === 'featured' && pinnedCards ? [...pinnedCards, ...projectCards.filter(card => !pinnedCards.includes(card))] : projectCards;
   for (const card of order) projectGrid.append(card);
   filterStatus.textContent = category === 'featured' ? `${visibleCount} featured projects · ${projectCards.length} total` : `${visibleCount} of ${projectCards.length} projects shown`;
   for (const toggle of projectToggles) {
@@ -199,11 +200,21 @@ function setProjectHomepage(card, homepage) {
   card.dataset.homepage = homepage;
 }
 
+function addDeploymentLink(card, repo) {
+  if (typeof repo.vercel !== 'string' || !/^https:\/\/[a-z0-9.-]+\.vercel\.app\/?$/i.test(repo.vercel)) return;
+  card.dataset.vercel = repo.vercel;
+  const actions = card.querySelector('.card-actions');
+  if (!actions || [...actions.querySelectorAll('a')].some(a => a.href.replace(/\/$/, '') === repo.vercel.replace(/\/$/, ''))) return;
+  const link = makeLink('▲ Vercel', repo.vercel, 'text-link');
+  link.title = 'Open production deployment on Vercel';
+  actions.append(link);
+}
 function addRepositoryCard(repo) {
   const key = repo.fullName.toLowerCase();
   if (repositoryCards.has(key)) {
     const card = repositoryCards.get(key);
     setProjectHomepage(card, repo.homepage);
+    addDeploymentLink(card, repo);
     return card;
   }
   const card = document.createElement('article');
@@ -231,6 +242,7 @@ function addRepositoryCard(repo) {
   if (card.dataset.homepage) actions.append(makeLink(card.dataset.category === 'game' ? 'Play game' : 'Open live project', card.dataset.homepage, 'text-link'));
   body.append(actions);
   card.append(body);
+  addDeploymentLink(card, repo);
   addExploreButton(card);
   setCardCover(card);
   projectCards.push(card);
@@ -241,7 +253,7 @@ function addRepositoryCard(repo) {
 
 async function loadGitHubProjects() {
   try {
-    const response = await fetch('projects-feed.json');
+    const response = await fetch('projects-feed.json', { cache: 'no-cache' });
     if (!response.ok) return;
     const feed = await response.json();
     const validName = /^[a-z\d-]+\/[\w.-]+$/i;
