@@ -1,11 +1,13 @@
 {
   "pins": [
     "shahariarfahimdev/fahimx-terminal",
-    "shahariarfahimdev/RescueRoute",
+    "shahariarfahimdev/The-Last-Five-Minutes",
+    "shahariarfahimdev/Flutter-Android-UI-Lab",
     "shahariarfahimdev/Advanced-React-Calendar-V2",
     "shahariarfahimdev/CUNY-Student-Registration-Portal",
-    "shahariarfahimdev/FahimOS-2.0.2",
-    "FahimX/Cloud-Cert-Academy"
+    "FahimX/Cloud-Cert-Academy",
+    "FahimX/G23-Exam-Master",
+    "shahariarfahimdev/RescueRoute"
   ],
   "repositories": [
     {
@@ -216,7 +218,8 @@
       "description": "Browser command sandbox with interactive CLI lessons, command references, and cross-shell translation.",
       "homepage": "https://fahimx-terminal.vercel.app",
       "linkLabel": "Open browser sandbox",
-      "url": "https://github.com/shahariarfahimdev/fahimx-terminal"
+      "url": "https://github.com/shahariarfahimdev/fahimx-terminal",
+      "vercel": "https://fahimx-terminal.vercel.app"
     },
     {
       "name": "Advanced React Calendar V2",
@@ -234,7 +237,8 @@
       "description": "Independent AWS CLF-C02 and Microsoft Azure AI-200 practice with guided labs, flashcards, and exams.",
       "homepage": "https://cloud-cert-academy.vercel.app/",
       "linkLabel": "Open study app",
-      "url": "https://github.com/FahimX/Cloud-Cert-Academy"
+      "url": "https://github.com/FahimX/Cloud-Cert-Academy",
+      "vercel": "https://cloud-cert-academy.vercel.app/"
     },
     {
       "name": "G-23 Exam Master",
@@ -243,7 +247,8 @@
       "description": "Independent FDNY G-23 study app with timed mocks, flashcards, and progress tracking.",
       "homepage": "https://fahimx.github.io/G23-Exam-Master/",
       "linkLabel": "Open study app",
-      "url": "https://github.com/FahimX/G23-Exam-Master"
+      "url": "https://github.com/FahimX/G23-Exam-Master",
+      "vercel": "https://g23-exam-master.vercel.app"
     },
     {
       "name": "CUNY Student Registration Portal",
@@ -280,6 +285,24 @@
       "homepage": "https://shahariarfahimdev.github.io/Connect-Four-Basic/",
       "linkLabel": "Play in browser",
       "url": "https://github.com/shahariarfahimdev/Connect-Four-Basic"
+    },
+    {
+      "name": "The Last Five Minutes",
+      "fullName": "shahariarfahimdev/The-Last-Five-Minutes",
+      "language": "JavaScript",
+      "description": "Cinematic RPG Maker MV adventure with randomized puzzles, combat, checkpoints and a five-minute finale.",
+      "homepage": "https://shahariarfahimdev.github.io/The-Last-Five-Minutes/",
+      "vercel": "https://the-last-five-minutes-web.vercel.app",
+      "url": "https://github.com/shahariarfahimdev/The-Last-Five-Minutes"
+    },
+    {
+      "name": "Flutter Android UI Lab",
+      "fullName": "shahariarfahimdev/Flutter-Android-UI-Lab",
+      "language": "Dart",
+      "description": "Two interactive Flutter and Dart UI projects developed in Android Studio.",
+      "homepage": "https://shahariarfahimdev.github.io/Flutter-Android-UI-Lab/",
+      "vercel": null,
+      "url": "https://github.com/shahariarfahimdev/Flutter-Android-UI-Lab"
     }
   ]
 }
