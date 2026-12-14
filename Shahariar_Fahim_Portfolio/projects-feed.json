@@ -3,6 +3,7 @@
     "shahariarfahimdev/fahimx-terminal",
     "shahariarfahimdev/The-Last-Five-Minutes",
     "shahariarfahimdev/Flutter-Android-UI-Lab",
+    "shahariarfahimdev/Interactive-Pixel-Fish",
     "shahariarfahimdev/Advanced-React-Calendar-V2",
     "shahariarfahimdev/CUNY-Student-Registration-Portal",
     "FahimX/Cloud-Cert-Academy",
@@ -303,6 +304,15 @@
       "homepage": "https://shahariarfahimdev.github.io/Flutter-Android-UI-Lab/",
       "vercel": null,
       "url": "https://github.com/shahariarfahimdev/Flutter-Android-UI-Lab"
+    },
+    {
+      "name": "Interactive Pixel Fish",
+      "fullName": "shahariarfahimdev/Interactive-Pixel-Fish",
+      "url": "https://github.com/shahariarfahimdev/Interactive-Pixel-Fish",
+      "language": "Dart",
+      "description": "Responsive Flutter pixel-art experiment with four body colors, independent eye color and immediate state updates.",
+      "homepage": "https://shahariarfahimdev.github.io/Interactive-Pixel-Fish/",
+      "linkLabel": "Try interactive fish"
     }
   ]
 }
