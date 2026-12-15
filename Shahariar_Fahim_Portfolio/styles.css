@@ -578,3 +578,11 @@ dialog::backdrop { background: #151013c9; }
 .theme-options.icon-only .swatch-group{display:grid;grid-template-columns:repeat(3,var(--picker-size));gap:3px;border-top:1px solid var(--line);padding-top:6px}
 .theme-options.icon-only .swatch-group .appearance-icon{width:var(--picker-size);height:var(--picker-size)}
 @media(pointer:coarse){.theme-options.icon-only{--picker-size:36px}}
+
+/* Project Studio catalog and technology chips */
+.project-search { min-height:36px; min-width:160px; max-width:100%; border:1px solid var(--line); background:var(--white); color:var(--ink); border-radius:8px; padding:7px 10px; font:inherit; font-size:.85rem; }
+.stack-intro { color:var(--muted); max-width:76ch; }
+.stack-grid .tech-chip { display:inline-flex; align-items:center; padding:6px 9px; border:1px solid var(--line); border-radius:7px; background:var(--soft); color:var(--ink); font-size:.82rem; line-height:1.4; }
+.stack-grid article h3 { font-size:1.05rem; margin-bottom:12px; }
+.stack-grid { align-items:start; }
+@media(max-width:600px){.project-search{width:100%}.stack-grid{gap:10px}}
