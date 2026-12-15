@@ -34,7 +34,8 @@
       "url": "https://github.com/shahariarfahimdev/Flappy-Bird",
       "language": "HTML",
       "description": "Responsive canvas arcade game with flap physics, collision detection and persistent high scores.",
-      "homepage": "demos/flappy-bird.html"
+      "homepage": "demos/flappy-bird.html",
+      "category": "game"
     },
     {
       "name": "Course-Enrollment-Manager",
@@ -61,7 +62,8 @@
       "description": "Play Connect 4 against three AI difficulty levels or challenge a friend on the same device.",
       "language": "HTML",
       "homepage": "https://shahariarfahimdev.github.io/Connect-4-Web/",
-      "linkLabel": "Open project website"
+      "linkLabel": "Open project website",
+      "category": "game"
     },
     {
       "name": "Java-Swing-Calculator",
@@ -70,7 +72,8 @@
       "description": "A Java Swing desktop calculator and a browser demo supporting arithmetic, percentages, and decimal input.",
       "language": "HTML",
       "homepage": "https://shahariarfahimdev.github.io/Java-Swing-Calculator/",
-      "linkLabel": "Open project website"
+      "linkLabel": "Open project website",
+      "category": "java"
     },
     {
       "name": "Chronos-Fall",
@@ -79,14 +82,16 @@
       "description": "A browser-based survival RPG with a five-minute timer, five territories, tactical combat, and puzzles.",
       "language": "HTML",
       "homepage": "https://shahariarfahimdev.github.io/Chronos-Fall/index.html?v=3",
-      "linkLabel": "Open project website"
+      "linkLabel": "Open project website",
+      "category": "game"
     },
     {
       "name": "whats-up-bro-game",
       "fullName": "shahariarfahimdev/whats-up-bro-game",
       "url": "https://github.com/shahariarfahimdev/whats-up-bro-game",
       "description": "A personalized arcade quiz built with React, TypeScript, and Vite, with three questions and a surprise ending.",
-      "language": "TypeScript"
+      "language": "TypeScript",
+      "category": "game"
     },
     {
       "name": "CSharp-OOP-Class-Testing",
@@ -95,7 +100,8 @@
       "description": "Five .NET 10 console projects exploring C# class design, encapsulation, factory methods, and data access stubs.",
       "language": "C#",
       "homepage": "demos/csharp-oop-class-testing.html",
-      "linkLabel": "Interactive showcase"
+      "linkLabel": "Interactive showcase",
+      "category": "dotnet"
     },
     {
       "name": "JavaBeans-Color-Preferences",
@@ -165,7 +171,8 @@
       "description": "CST 3624 project site explaining a MongoDB-backed memory store for an AI chatbot, with data models, query examples, and screenshots.",
       "language": "HTML",
       "homepage": "https://shahariarfahimdev.github.io/ai_memory-site/",
-      "linkLabel": "Open project website"
+      "linkLabel": "Open project website",
+      "category": "data"
     },
     {
       "name": "Smart-Elevator",
@@ -174,7 +181,8 @@
       "description": "A City Tech project site proposing destination-based elevator assignment to reduce campus congestion.",
       "language": "HTML",
       "homepage": "https://shahariarfahimdev.github.io/Smart-Elevator/",
-      "linkLabel": "Open project website"
+      "linkLabel": "Open project website",
+      "category": "design"
     },
     {
       "name": "PNT_SeleniumBootcamp_2022",
@@ -183,7 +191,8 @@
       "description": "Java browser-testing bootcamp project using Selenium WebDriver, TestNG, and Maven.",
       "language": "Java",
       "homepage": "demos/pnt_seleniumbootcamp_2022.html",
-      "linkLabel": "Interactive showcase"
+      "linkLabel": "Interactive showcase",
+      "category": "testing"
     },
     {
       "name": "PNT_JavaMidterm_2022",
@@ -192,7 +201,8 @@
       "description": "Fall 2022 Java midterm coursework and starter materials, with original setup instructions and bundled libraries.",
       "language": "Java",
       "homepage": "demos/pnt_javamidterm_2022.html",
-      "linkLabel": "Interactive showcase"
+      "linkLabel": "Interactive showcase",
+      "category": "learning"
     },
     {
       "name": "Complete_Java",
@@ -201,7 +211,8 @@
       "description": "Fall 2022 Java reference examples and exercises for learning the language.",
       "language": "Java",
       "homepage": "demos/complete_java.html",
-      "linkLabel": "Interactive showcase"
+      "linkLabel": "Interactive showcase",
+      "category": "learning"
     },
     {
       "name": "PNT_HrSystems_2022",
@@ -210,7 +221,8 @@
       "description": "Fork of a Java HR systems training project with payroll and net-pay calculation exercises.",
       "language": "Gherkin",
       "homepage": "demos/pnt_hrsystems_2022.html",
-      "linkLabel": "Interactive showcase"
+      "linkLabel": "Interactive showcase",
+      "category": "testing"
     },
     {
       "name": "FahimX Terminal",
@@ -220,7 +232,8 @@
       "homepage": "https://fahimx-terminal.vercel.app",
       "linkLabel": "Open browser sandbox",
       "url": "https://github.com/shahariarfahimdev/fahimx-terminal",
-      "vercel": "https://fahimx-terminal.vercel.app"
+      "vercel": "https://fahimx-terminal.vercel.app",
+      "category": "tools"
     },
     {
       "name": "Advanced React Calendar V2",
@@ -239,7 +252,8 @@
       "homepage": "https://cloud-cert-academy.vercel.app/",
       "linkLabel": "Open study app",
       "url": "https://github.com/FahimX/Cloud-Cert-Academy",
-      "vercel": "https://cloud-cert-academy.vercel.app/"
+      "vercel": "https://cloud-cert-academy.vercel.app/",
+      "category": "learning"
     },
     {
       "name": "G-23 Exam Master",
@@ -249,7 +263,8 @@
       "homepage": "https://fahimx.github.io/G23-Exam-Master/",
       "linkLabel": "Open study app",
       "url": "https://github.com/FahimX/G23-Exam-Master",
-      "vercel": "https://g23-exam-master.vercel.app"
+      "vercel": "https://g23-exam-master.vercel.app",
+      "category": "learning"
     },
     {
       "name": "CUNY Student Registration Portal",
@@ -267,7 +282,8 @@
       "description": "Airtable prototype for managing vendors, market dates, booth assignments, and attendance.",
       "homepage": "https://shahariarfahimdev.github.io/GreenMarket-Connect/",
       "linkLabel": "View project",
-      "url": "https://github.com/shahariarfahimdev/GreenMarket-Connect"
+      "url": "https://github.com/shahariarfahimdev/GreenMarket-Connect",
+      "category": "design"
     },
     {
       "name": "JavaFX SceneBuilder UI",
@@ -276,7 +292,8 @@
       "description": "JavaFX layout study using FXML, TilePane, and FlowPane, with an interactive browser recreation.",
       "homepage": "https://shahariarfahimdev.github.io/JavaFX-SceneBuilder-UI/",
       "linkLabel": "Open browser recreation",
-      "url": "https://github.com/shahariarfahimdev/JavaFX-SceneBuilder-UI"
+      "url": "https://github.com/shahariarfahimdev/JavaFX-SceneBuilder-UI",
+      "category": "java"
     },
     {
       "name": "Connect Four Basic",
@@ -285,7 +302,8 @@
       "description": "Two-player browser Connect Four with keyboard controls, win detection, and a session scoreboard.",
       "homepage": "https://shahariarfahimdev.github.io/Connect-Four-Basic/",
       "linkLabel": "Play in browser",
-      "url": "https://github.com/shahariarfahimdev/Connect-Four-Basic"
+      "url": "https://github.com/shahariarfahimdev/Connect-Four-Basic",
+      "category": "game"
     },
     {
       "name": "The Last Five Minutes",
@@ -294,7 +312,8 @@
       "description": "Cinematic RPG Maker MV adventure with randomized puzzles, combat, checkpoints and a five-minute finale.",
       "homepage": "https://shahariarfahimdev.github.io/The-Last-Five-Minutes/",
       "vercel": "https://the-last-five-minutes-web.vercel.app",
-      "url": "https://github.com/shahariarfahimdev/The-Last-Five-Minutes"
+      "url": "https://github.com/shahariarfahimdev/The-Last-Five-Minutes",
+      "category": "game"
     },
     {
       "name": "Flutter Android UI Lab",
@@ -303,7 +322,8 @@
       "description": "Two interactive Flutter and Dart UI projects developed in Android Studio.",
       "homepage": "https://shahariarfahimdev.github.io/Flutter-Android-UI-Lab/",
       "vercel": null,
-      "url": "https://github.com/shahariarfahimdev/Flutter-Android-UI-Lab"
+      "url": "https://github.com/shahariarfahimdev/Flutter-Android-UI-Lab",
+      "category": "mobile"
     },
     {
       "name": "Interactive Pixel Fish",
@@ -312,7 +332,39 @@
       "language": "Dart",
       "description": "Responsive Flutter pixel-art experiment with four body colors, independent eye color and immediate state updates.",
       "homepage": "https://shahariarfahimdev.github.io/Interactive-Pixel-Fish/",
-      "linkLabel": "Try interactive fish"
+      "linkLabel": "Try interactive fish",
+      "category": "mobile"
+    },
+    {
+      "name": "FAHIM-X System Monitor",
+      "fullName": "shahariarfahimdev/FahimX-System-Monitor",
+      "url": "https://github.com/shahariarfahimdev/FahimX-System-Monitor",
+      "language": "Python",
+      "description": "Live terminal CPU, RAM and disk monitoring with Rich and Psutil, plus an interactive browser simulator using synthetic metrics. Version 1.0.0.",
+      "homepage": "https://shahariarfahimdev.github.io/FahimX-System-Monitor/",
+      "linkLabel": "Interactive simulator",
+      "category": "python",
+      "tags": [
+        "Python",
+        "Rich",
+        "Psutil",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "Shahariar Fahim Dev Studio",
+      "fullName": "shahariarfahimdev/ShahariarFahimDev-Studio",
+      "url": "https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio",
+      "language": "JavaScript",
+      "description": "Responsive developer portfolio with project discovery, interactive previews, theme controls and a curated GitHub project catalog.",
+      "homepage": "./",
+      "category": "web",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GitHub Pages"
+      ]
     }
   ]
 }
