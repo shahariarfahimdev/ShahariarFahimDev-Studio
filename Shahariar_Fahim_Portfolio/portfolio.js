@@ -155,6 +155,26 @@ let pinnedCards = null;
 const filterStatus = document.querySelector('#filter-status');
 const projectToggles = [...document.querySelectorAll('[data-project-toggle]')];
 
+const controls = document.createElement('div');
+controls.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-left:auto';
+const sortSelect = document.createElement('select');
+const languageSelect = document.createElement('select');
+for (const [select,label,options] of [[sortSelect,'Sort projects',[['default','Default order'],['asc','A–Z'],['desc','Z–A']]],[languageSelect,'Filter by language',[['all','All languages'],['Java','Java'],['JavaScript','JavaScript'],['TypeScript','TypeScript'],['C','C'],['C++','C++'],['C#','C#'],['Python','Python'],['Dart','Dart'],['HTML','HTML'],['CSS','CSS'],['PHP','PHP'],['SQL','SQL']]]]) {
+  select.setAttribute('aria-label',label);
+  select.className = 'button button-outline';
+  select.style.cssText = 'font-size:11px;padding:4px 8px;min-height:28px;width:auto;background:transparent;color:inherit';
+  for (const [value,name] of options) select.add(new Option(name,value));
+  controls.append(select);
+}
+const topToggle = projectToggles[0];
+topToggle.before(controls);
+for (const toggle of projectToggles) toggle.style.cssText = 'font-size:11px;padding:4px 8px;min-height:28px';
+function languages(card) {
+  return [card.dataset.language || '', ...Array.from(card.querySelectorAll('.tags li,.card-category'), el => el.textContent)].flatMap(s => s.split(/[·,|/]/)).map(s => s.trim().toLowerCase());
+}
+for (const select of [sortSelect,languageSelect]) select.addEventListener('change', () => {
+  showProjects(filters.querySelector('[aria-pressed="true"]'));
+});
 function showProjects(button) {
   for (const filter of filters.querySelectorAll('[data-filter]')) {
     filter.setAttribute('aria-pressed', String(filter === button));
@@ -163,15 +183,18 @@ function showProjects(button) {
   const category = button.dataset.filter;
   let visibleCount = 0;
   for (const card of projectCards) {
-    const matches = category === 'featured'
+    const categoryMatches = category === 'featured'
       ? (pinnedCards ? pinnedCards.includes(card) : card.hasAttribute('data-featured'))
       : category === 'all' || category === card.dataset.category;
+    const matches = categoryMatches && (languageSelect.value === 'all' || languages(card).includes(languageSelect.value.toLowerCase()));
     card.hidden = !matches;
     if (matches) visibleCount += 1;
   }
   // Preserve the curated engineering-impact order even when the GitHub pin feed has a different order.
   const order = category === 'featured' && pinnedCards ? [...pinnedCards, ...projectCards.filter(card => !pinnedCards.includes(card))] : projectCards;
-  for (const card of order) projectGrid.append(card);
+  const sorted = [...order];
+  if (sortSelect.value !== 'default') sorted.sort((a,b) => (sortSelect.value === 'asc' ? 1 : -1) * a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent, undefined, {sensitivity:'base',numeric:true}));
+  for (const card of sorted) projectGrid.append(card);
   filterStatus.textContent = category === 'featured' ? `${visibleCount} featured projects · ${projectCards.length} total` : `${visibleCount} of ${projectCards.length} projects shown`;
   for (const toggle of projectToggles) {
     const expanded = category === 'all';
@@ -213,6 +236,7 @@ function addRepositoryCard(repo) {
   const key = repo.fullName.toLowerCase();
   if (repositoryCards.has(key)) {
     const card = repositoryCards.get(key);
+    if (repo.language) card.dataset.language = repo.language;
     setProjectHomepage(card, repo.homepage);
     addDeploymentLink(card, repo);
     return card;
@@ -220,6 +244,7 @@ function addRepositoryCard(repo) {
   const card = document.createElement('article');
   card.className = 'project-card repository-card';
   card.dataset.mediaKey = key.split('/')[1];
+  if (repo.language) card.dataset.language = repo.language;
   setProjectHomepage(card, repo.homepage);
   card.dataset.category = /^(Flappy-Bird|whats-up-bro-game)$/i.test(repo.name) ? 'game' : /^(Java|C#)$/i.test(repo.language) ? 'java' : /^(HTML|JavaScript|TypeScript|CSS)$/i.test(repo.language) ? 'web' : 'repository';
 
