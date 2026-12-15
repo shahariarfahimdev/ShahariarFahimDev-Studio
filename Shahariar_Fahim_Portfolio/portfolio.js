@@ -142,12 +142,15 @@ const projectGrid = document.querySelector('#project-grid');
 const projectCards = [...projectGrid.querySelectorAll('.project-card')];
 const curatedProjects = [...projectCards];
 const repositoryCards = new Map();
+const projectCategories = {"fahimx-system-monitor":"python","flutter-android-ui-lab":"mobile","interactive-pixel-fish":"mobile","csharp-oop-class-testing":"dotnet","pnt_seleniumbootcamp_2022":"testing","pnt_hrsystems_2022":"testing","pnt_javamidterm_2022":"learning","complete_java":"learning","chronos-fall":"game","the-last-five-minutes":"game","connect-4-web":"game","connect-four-basic":"game","flappy-bird":"game","whats-up-bro-game":"game","smart-elevator":"design","greenmarket-connect":"design","cloud-cert-academy":"learning","g23-exam-master":"learning","fahimx-terminal":"tools","ai_memory-site":"data","java-swing-calculator":"java","javafx-scenebuilder-ui":"java"};
+function categoryFor(repo, fallback = 'repository') { return projectCategories[repo.fullName.split('/')[1].toLowerCase()] || repo.category || fallback; }
 for (const card of curatedProjects) {
   const link = card.querySelector('a[href^="https://github.com/shahariarfahimdev/"]');
   if (link) {
     const path = new URL(link.href).pathname.slice(1).toLowerCase();
     card.dataset.mediaKey = path.split('/')[1];
     repositoryCards.set(path, card);
+    card.dataset.category = projectCategories[path.split('/')[1]] || card.dataset.category;
   }
   addExploreButton(card);
 }
@@ -157,6 +160,8 @@ const projectToggles = [...document.querySelectorAll('[data-project-toggle]')];
 
 const controls = document.createElement('div');
 controls.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-left:auto';
+const searchInput = document.createElement('input');
+searchInput.type = 'search'; searchInput.placeholder = 'Search projects…'; searchInput.setAttribute('aria-label','Search projects'); searchInput.className = 'project-search'; controls.append(searchInput);
 const sortSelect = document.createElement('select');
 const languageSelect = document.createElement('select');
 for (const [select,label,options] of [[sortSelect,'Sort projects',[['default','Default order'],['asc','A–Z'],['desc','Z–A']]],[languageSelect,'Filter by language',[['all','All languages'],['Java','Java'],['JavaScript','JavaScript'],['TypeScript','TypeScript'],['C','C'],['C++','C++'],['C#','C#'],['Python','Python'],['Dart','Dart'],['HTML','HTML'],['CSS','CSS'],['PHP','PHP'],['SQL','SQL']]]]) {
@@ -166,6 +171,10 @@ for (const [select,label,options] of [[sortSelect,'Sort projects',[['default','D
   for (const [value,name] of options) select.add(new Option(name,value));
   controls.append(select);
 }
+searchInput.addEventListener('input', () => {
+  const active = filters.querySelector('[aria-pressed="true"]');
+  showProjects(searchInput.value.trim() && active.dataset.filter === 'featured' ? filters.querySelector('[data-filter="all"]') : active);
+});
 const topToggle = projectToggles[0];
 topToggle.before(controls);
 for (const toggle of projectToggles) toggle.style.cssText = 'font-size:11px;padding:4px 8px;min-height:28px';
@@ -186,7 +195,8 @@ function showProjects(button) {
     const categoryMatches = category === 'featured'
       ? (pinnedCards ? pinnedCards.includes(card) : card.hasAttribute('data-featured'))
       : category === 'all' || category === card.dataset.category;
-    const matches = categoryMatches && (languageSelect.value === 'all' || languages(card).includes(languageSelect.value.toLowerCase()));
+    const query = searchInput.value.trim().toLowerCase();
+    const matches = categoryMatches && (languageSelect.value === 'all' || languages(card).includes(languageSelect.value.toLowerCase())) && (!query || (card.textContent + ' ' + (card.dataset.language || '')).toLowerCase().includes(query));
     card.hidden = !matches;
     if (matches) visibleCount += 1;
   }
@@ -237,6 +247,7 @@ function addRepositoryCard(repo) {
   if (repositoryCards.has(key)) {
     const card = repositoryCards.get(key);
     if (repo.language) card.dataset.language = repo.language;
+    card.dataset.category = categoryFor(repo, card.dataset.category);
     setProjectHomepage(card, repo.homepage);
     addDeploymentLink(card, repo);
     return card;
@@ -246,7 +257,7 @@ function addRepositoryCard(repo) {
   card.dataset.mediaKey = key.split('/')[1];
   if (repo.language) card.dataset.language = repo.language;
   setProjectHomepage(card, repo.homepage);
-  card.dataset.category = /^(Flappy-Bird|whats-up-bro-game)$/i.test(repo.name) ? 'game' : /^(Java|C#)$/i.test(repo.language) ? 'java' : /^(HTML|JavaScript|TypeScript|CSS)$/i.test(repo.language) ? 'web' : 'repository';
+  card.dataset.category = categoryFor(repo, /^(Java)$/i.test(repo.language) ? 'java' : /^C#$/i.test(repo.language) ? 'dotnet' : /^Python$/i.test(repo.language) ? 'python' : /^Dart$/i.test(repo.language) ? 'mobile' : /^(HTML|JavaScript|TypeScript|CSS)$/i.test(repo.language) ? 'web' : 'repository');
 
   const body = document.createElement('div');
   body.className = 'project-body';
@@ -283,7 +294,7 @@ async function loadGitHubProjects() {
     const feed = await response.json();
     const validName = /^[a-z\d-]+\/[\w.-]+$/i;
     for (const repo of feed.repositories) {
-      if (validName.test(repo.fullName)) addRepositoryCard(repo);
+      if (repo.visibility !== 'private' && repo.private !== true && validName.test(repo.fullName)) addRepositoryCard(repo);
     }
     if (feed.pins?.length) {
       pinnedCards = [...new Set(feed.pins.filter((name) => validName.test(name)).map((name) =>
