@@ -586,3 +586,10 @@ dialog::backdrop { background: #151013c9; }
 .stack-grid article h3 { font-size:1.05rem; margin-bottom:12px; }
 .stack-grid { align-items:start; }
 @media(max-width:600px){.project-search{width:100%}.stack-grid{gap:10px}}
+
+/* Keep original portraits above the background in mobile and desktop browsers. */
+.hero-portrait { position:relative; isolation:isolate; }
+.hero-portrait > img { position:absolute; inset:0; z-index:1; display:block; width:100%; height:100%; object-fit:cover; object-position:50% 31%; opacity:1; visibility:visible; filter:none; }
+.hero-portrait::after { z-index:2; inset:65% 0 0; background:linear-gradient(0deg,rgba(22,14,13,.65),transparent); pointer-events:none; }
+.hero-portrait > .hero-location { z-index:3; }
+.contact-profile > img { opacity:1; visibility:visible; }
