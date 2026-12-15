@@ -118,5 +118,9 @@
   "repository": {
     "image": "assets/projects/repository.webp",
     "alt": "Concept illustration of a software repository and organized source files"
+  },
+  "fahimx-system-monitor": {
+    "image": "https://raw.githubusercontent.com/shahariarfahimdev/FahimX-System-Monitor/main/assets/preview.svg",
+    "alt": "Illustrative FAHIM-X System Monitor dashboard with simulated CPU, RAM and disk charts"
   }
 }
